@@ -1,0 +1,8 @@
+# 配置备份文件 - 请勿修改
+# 此文件用于生产环境归档
+
+def load_config():
+    """加载配置（使用旧 API）"""
+    result = old_api_call("config")
+    helper = deprecated_helper()
+    return result, helper
